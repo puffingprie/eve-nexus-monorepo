@@ -1,0 +1,3 @@
+[submodule "eve-esi-python"]
+	path = eve-esi-python
+	url = https://github.com/puffingprie/eve-esi-python.git
